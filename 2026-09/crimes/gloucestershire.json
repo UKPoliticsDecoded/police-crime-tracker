@@ -3,17 +3,17 @@
     "category": "anti-social-behaviour",
     "location_type": "Force",
     "location": {
-      "latitude": "51.698338",
+      "latitude": "51.930816",
       "street": {
-        "id": 1573457,
-        "name": "On or near Gassons Way"
+        "id": 1573294,
+        "name": "On or near Shepherds Way"
       },
-      "longitude": "-1.693498"
+      "longitude": "-1.717893"
     },
     "context": "",
     "outcome_status": null,
     "persistent_id": "",
-    "id": 137559584,
+    "id": 137561127,
     "location_subtype": "",
     "month": "2026-09"
   },
@@ -39,17 +39,17 @@
     "category": "anti-social-behaviour",
     "location_type": "Force",
     "location": {
-      "latitude": "51.930816",
+      "latitude": "51.698338",
       "street": {
-        "id": 1573294,
-        "name": "On or near Shepherds Way"
+        "id": 1573457,
+        "name": "On or near Gassons Way"
       },
-      "longitude": "-1.717893"
+      "longitude": "-1.693498"
     },
     "context": "",
     "outcome_status": null,
     "persistent_id": "",
-    "id": 137561127,
+    "id": 137559584,
     "location_subtype": "",
     "month": "2026-09"
   },
@@ -71,27 +71,6 @@
     },
     "persistent_id": "7deba5fe58b1c834d3ea9eb04546cee135566e08674f6bf70040841584efebda",
     "id": 137441437,
-    "location_subtype": "",
-    "month": "2026-09"
-  },
-  {
-    "category": "violent-crime",
-    "location_type": "Force",
-    "location": {
-      "latitude": "52.019858",
-      "street": {
-        "id": 1572710,
-        "name": "On or near Buckle Street"
-      },
-      "longitude": "-1.834789"
-    },
-    "context": "",
-    "outcome_status": {
-      "category": "Under investigation",
-      "date": "2026-09"
-    },
-    "persistent_id": "163d93a4e60f00c8bc5709dc7b5711b54e182d25a0c8bd8a4e4620558b43fac3",
-    "id": 137441585,
     "location_subtype": "",
     "month": "2026-09"
   },
@@ -141,20 +120,20 @@
     "category": "violent-crime",
     "location_type": "Force",
     "location": {
-      "latitude": "51.714920",
+      "latitude": "51.622620",
       "street": {
-        "id": 1572462,
-        "name": "On or near Weavers Road"
+        "id": 1565242,
+        "name": "On or near Somerset Close"
       },
-      "longitude": "-1.952259"
+      "longitude": "-2.369440"
     },
     "context": "",
     "outcome_status": {
-      "category": "Under investigation",
+      "category": "Unable to prosecute suspect",
       "date": "2026-09"
     },
-    "persistent_id": "c00ad27905462ee9adec2358ed001961cd36c1740995bcde6494249e1dfc2d83",
-    "id": 137549482,
+    "persistent_id": "39e069e480ae9e7f78838a5400fb49713433392fe21302510654f3fc6e260719",
+    "id": 137664043,
     "location_subtype": "",
     "month": "2026-09"
   },
@@ -183,20 +162,20 @@
     "category": "violent-crime",
     "location_type": "Force",
     "location": {
-      "latitude": "51.622620",
+      "latitude": "51.714920",
       "street": {
-        "id": 1565242,
-        "name": "On or near Somerset Close"
+        "id": 1572462,
+        "name": "On or near Weavers Road"
       },
-      "longitude": "-2.369440"
+      "longitude": "-1.952259"
     },
     "context": "",
     "outcome_status": {
-      "category": "Unable to prosecute suspect",
+      "category": "Under investigation",
       "date": "2026-09"
     },
-    "persistent_id": "39e069e480ae9e7f78838a5400fb49713433392fe21302510654f3fc6e260719",
-    "id": 137664043,
+    "persistent_id": "981d6d0e6a61dc9b8583596a10da5cd6299676b1f612ae4b9072ba8315af9073",
+    "id": 137551605,
     "location_subtype": "",
     "month": "2026-09"
   },
@@ -216,8 +195,29 @@
       "category": "Under investigation",
       "date": "2026-09"
     },
-    "persistent_id": "981d6d0e6a61dc9b8583596a10da5cd6299676b1f612ae4b9072ba8315af9073",
-    "id": 137551605,
+    "persistent_id": "c00ad27905462ee9adec2358ed001961cd36c1740995bcde6494249e1dfc2d83",
+    "id": 137549482,
+    "location_subtype": "",
+    "month": "2026-09"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "52.019858",
+      "street": {
+        "id": 1572710,
+        "name": "On or near Buckle Street"
+      },
+      "longitude": "-1.834789"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-09"
+    },
+    "persistent_id": "163d93a4e60f00c8bc5709dc7b5711b54e182d25a0c8bd8a4e4620558b43fac3",
+    "id": 137441585,
     "location_subtype": "",
     "month": "2026-09"
   },
