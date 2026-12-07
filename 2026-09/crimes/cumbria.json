@@ -66,27 +66,6 @@
     "category": "violent-crime",
     "location_type": "Force",
     "location": {
-      "latitude": "54.385411",
-      "street": {
-        "id": 2258468,
-        "name": "On or near Parking Area"
-      },
-      "longitude": "-3.180001"
-    },
-    "context": "",
-    "outcome_status": {
-      "category": "Under investigation",
-      "date": "2026-09"
-    },
-    "persistent_id": "bbafd9b9a04c10f7f899c2d36896b5f9c0a6aaec6a56c72ec3abb73b645466a1",
-    "id": 137723158,
-    "location_subtype": "",
-    "month": "2026-09"
-  },
-  {
-    "category": "violent-crime",
-    "location_type": "Force",
-    "location": {
       "latitude": "55.005707",
       "street": {
         "id": 2258505,
@@ -108,20 +87,20 @@
     "category": "violent-crime",
     "location_type": "Force",
     "location": {
-      "latitude": "54.228306",
+      "latitude": "54.385411",
       "street": {
-        "id": 2261970,
-        "name": "On or near The Orchard"
+        "id": 2258468,
+        "name": "On or near Parking Area"
       },
-      "longitude": "-2.767088"
+      "longitude": "-3.180001"
     },
     "context": "",
     "outcome_status": {
       "category": "Under investigation",
       "date": "2026-09"
     },
-    "persistent_id": "95d60e555e4e3f9a22c50fdf26013919688b8a0a4cbc339f755a892a48c97885",
-    "id": 137698050,
+    "persistent_id": "bbafd9b9a04c10f7f899c2d36896b5f9c0a6aaec6a56c72ec3abb73b645466a1",
+    "id": 137723158,
     "location_subtype": "",
     "month": "2026-09"
   },
@@ -143,6 +122,27 @@
     },
     "persistent_id": "3c869bcdb65337d69d6a11c8b4f349357ec5ca0c2b96b39161b11ed807bd4f39",
     "id": 137724453,
+    "location_subtype": "",
+    "month": "2026-09"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "54.228306",
+      "street": {
+        "id": 2261970,
+        "name": "On or near The Orchard"
+      },
+      "longitude": "-2.767088"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-09"
+    },
+    "persistent_id": "95d60e555e4e3f9a22c50fdf26013919688b8a0a4cbc339f755a892a48c97885",
+    "id": 137698050,
     "location_subtype": "",
     "month": "2026-09"
   }
