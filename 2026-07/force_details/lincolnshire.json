@@ -6,8 +6,20 @@
   "telephone": "101",
   "engagement_methods": [
     {
-      "type": "Website",
-      "title": "Lincolnshire Police",
+      "type": "facebook",
+      "title": "facebook",
+      "description": null,
+      "url": "https://www.facebook.com/lincspolice"
+    },
+    {
+      "type": "twitter",
+      "title": "twitter",
+      "description": null,
+      "url": "https://x.com/lincspolice"
+    },
+    {
+      "type": "web",
+      "title": "web",
       "description": null,
       "url": "http://lincs.police.uk/"
     }

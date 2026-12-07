@@ -2,26 +2,26 @@
   "id": "sussex",
   "name": "Sussex Police",
   "description": null,
-  "url": "http://www.sussex.police.uk/",
+  "url": "https://sussex.police.uk",
   "telephone": "101",
   "engagement_methods": [
     {
-      "type": "Facebook",
-      "title": "Facebook",
-      "description": "<p>Follow us on Facebook</p>",
+      "type": "facebook",
+      "title": "facebook",
+      "description": null,
       "url": "https://www.facebook.com/sussexpoliceforce"
     },
     {
-      "type": "Twitter",
-      "title": "Twitter",
-      "description": "<p>Follow us on Twitter</p>",
+      "type": "twitter",
+      "title": "twitter",
+      "description": null,
       "url": "https://twitter.com/sussex_police"
     },
     {
-      "type": "Youtube",
-      "title": "Youtube",
-      "description": "<p>View our latest videos on YouTube</p>",
-      "url": "https://www.youtube.com/user/sussexpoliceforce"
+      "type": "web",
+      "title": "web",
+      "description": null,
+      "url": "https://sussex.police.uk"
     }
   ]
 }
