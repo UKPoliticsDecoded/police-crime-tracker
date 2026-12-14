@@ -8896,25 +8896,25 @@
     },
     {
       "month": "2026-08",
-      "national_crime_count": 513702,
+      "national_crime_count": 517015,
       "national_crime_categories": {
-        "anti-social-behaviour": 94974,
-        "bicycle-theft": 4590,
-        "burglary": 17749,
-        "criminal-damage-arson": 33950,
-        "drugs": 16416,
-        "other-theft": 33881,
-        "possession-of-weapons": 5163,
-        "public-order": 35587,
-        "robbery": 7043,
-        "shoplifting": 47996,
-        "theft-from-the-person": 7163,
-        "vehicle-crime": 25198,
-        "violent-crime": 174171,
-        "other-crime": 9821
+        "anti-social-behaviour": 95028,
+        "bicycle-theft": 4655,
+        "burglary": 17910,
+        "criminal-damage-arson": 34209,
+        "drugs": 16465,
+        "other-theft": 34151,
+        "possession-of-weapons": 5199,
+        "public-order": 35841,
+        "robbery": 7084,
+        "shoplifting": 48406,
+        "theft-from-the-person": 7181,
+        "vehicle-crime": 25354,
+        "violent-crime": 175619,
+        "other-crime": 9913
       },
-      "national_stop_and_search_count": 19820,
-      "national_crime_rate_per_1000": 8.04,
+      "national_stop_and_search_count": 20541,
+      "national_crime_rate_per_1000": 8.092,
       "methodology": "full-force-boundary",
       "coverage_mix": {
         "full-force-boundary": 44
@@ -8984,9 +8984,9 @@
           "crime_rate_per_1000": 8.154
         },
         "gloucestershire": {
-          "crime_count": 23,
-          "stop_and_search_count": 2,
-          "crime_rate_per_1000": 0.034
+          "crime_count": 3331,
+          "stop_and_search_count": 132,
+          "crime_rate_per_1000": 4.958
         },
         "greater-manchester": {
           "crime_count": 51,
@@ -9015,7 +9015,7 @@
         },
         "humberside": {
           "crime_count": 8580,
-          "stop_and_search_count": 5,
+          "stop_and_search_count": 341,
           "crime_rate_per_1000": 8.89
         },
         "kent": {
@@ -9030,7 +9030,7 @@
         },
         "leicestershire": {
           "crime_count": 9261,
-          "stop_and_search_count": 473,
+          "stop_and_search_count": 475,
           "crime_rate_per_1000": 7.867
         },
         "lincolnshire": {
@@ -9075,7 +9075,7 @@
         },
         "nottinghamshire": {
           "crime_count": 10935,
-          "stop_and_search_count": 7,
+          "stop_and_search_count": 257,
           "crime_rate_per_1000": 9.204
         },
         "northern-ireland": {
@@ -9119,17 +9119,17 @@
           "crime_rate_per_1000": 6.448
         },
         "warwickshire": {
-          "crime_count": 4664,
+          "crime_count": 4666,
           "stop_and_search_count": 3,
-          "crime_rate_per_1000": 7.242
+          "crime_rate_per_1000": 7.245
         },
         "west-mercia": {
-          "crime_count": 9369,
-          "stop_and_search_count": 296,
-          "crime_rate_per_1000": 6.944
+          "crime_count": 9372,
+          "stop_and_search_count": 299,
+          "crime_rate_per_1000": 6.946
         },
         "west-midlands": {
-          "crime_count": 28819,
+          "crime_count": 28820,
           "stop_and_search_count": 49,
           "crime_rate_per_1000": 9.52
         },
@@ -9144,7 +9144,7 @@
           "crime_rate_per_1000": 5.905
         }
       },
-      "rolling_12mo_crime_count": 5637309,
+      "rolling_12mo_crime_count": 5640622,
       "rolling_window_months": 12
     },
     {
@@ -9397,7 +9397,7 @@
           "crime_rate_per_1000": 5.535
         }
       },
-      "rolling_12mo_crime_count": 5662202,
+      "rolling_12mo_crime_count": 5665515,
       "rolling_window_months": 12
     }
   ],

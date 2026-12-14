@@ -1,5 +1,33 @@
 [
   {
+    "age_range": null,
+    "outcome": "A no further action disposal",
+    "involved_person": false,
+    "self_defined_ethnicity": null,
+    "gender": null,
+    "legislation": "Police and Criminal Evidence Act 1984 (section 1)",
+    "outcome_linked_to_object_of_search": true,
+    "datetime": "2026-08-08T13:05:00+00:00",
+    "removal_of_more_than_outer_clothing": null,
+    "outcome_object": {
+      "id": "bu-no-further-action",
+      "name": "A no further action disposal"
+    },
+    "location": {
+      "latitude": "50.779654",
+      "street": {
+        "id": 1772234,
+        "name": "On or near Bendibus Hill"
+      },
+      "longitude": "-4.284949"
+    },
+    "operation": false,
+    "officer_defined_ethnicity": null,
+    "type": "Vehicle search",
+    "operation_name": null,
+    "object_of_search": "Offensive weapons"
+  },
+  {
     "age_range": "over 34",
     "outcome": "A no further action disposal",
     "involved_person": true,
@@ -2971,7 +2999,7 @@
     "age_range": "25-34",
     "outcome": "Arrest",
     "involved_person": true,
-    "self_defined_ethnicity": "White - English/Welsh/Scottish/Northern Irish/British",
+    "self_defined_ethnicity": "White - Any other White background",
     "gender": "Male",
     "legislation": "Misuse of Drugs Act 1971 (section 23)",
     "outcome_linked_to_object_of_search": false,
@@ -3363,7 +3391,7 @@
     "age_range": "over 34",
     "outcome": "A no further action disposal",
     "involved_person": true,
-    "self_defined_ethnicity": "White - Any other White background",
+    "self_defined_ethnicity": "White - English/Welsh/Scottish/Northern Irish/British",
     "gender": "Male",
     "legislation": "Misuse of Drugs Act 1971 (section 23)",
     "outcome_linked_to_object_of_search": null,
@@ -5852,7 +5880,7 @@
     "object_of_search": "Controlled drugs"
   },
   {
-    "age_range": "25-34",
+    "age_range": null,
     "outcome": "Arrest",
     "involved_person": true,
     "self_defined_ethnicity": "Other ethnic group - Not stated",
@@ -7815,7 +7843,7 @@
     "age_range": "25-34",
     "outcome": "Arrest",
     "involved_person": true,
-    "self_defined_ethnicity": "White - Any other White background",
+    "self_defined_ethnicity": "Other ethnic group - Arab",
     "gender": "Male",
     "legislation": "Police and Criminal Evidence Act 1984 (section 1)",
     "outcome_linked_to_object_of_search": false,
@@ -7834,7 +7862,7 @@
       "longitude": "-4.147045"
     },
     "operation": false,
-    "officer_defined_ethnicity": "White",
+    "officer_defined_ethnicity": "Other",
     "type": "Person search",
     "operation_name": null,
     "object_of_search": "Offensive weapons"
@@ -9702,12 +9730,12 @@
       "name": "Community resolution"
     },
     "location": {
-      "latitude": "50.442249",
+      "latitude": "50.441446",
       "street": {
-        "id": 1784950,
-        "name": "On or near Parking Area"
+        "id": 1785014,
+        "name": "On or near Marine Park"
       },
-      "longitude": "-3.560533"
+      "longitude": "-3.559352"
     },
     "operation": false,
     "officer_defined_ethnicity": "White",
@@ -10920,34 +10948,6 @@
     "object_of_search": "Offensive weapons"
   },
   {
-    "age_range": null,
-    "outcome": "A no further action disposal",
-    "involved_person": false,
-    "self_defined_ethnicity": null,
-    "gender": null,
-    "legislation": "Police and Criminal Evidence Act 1984 (section 1)",
-    "outcome_linked_to_object_of_search": true,
-    "datetime": "2026-08-08T13:05:00+00:00",
-    "removal_of_more_than_outer_clothing": null,
-    "outcome_object": {
-      "id": "bu-no-further-action",
-      "name": "A no further action disposal"
-    },
-    "location": {
-      "latitude": "50.779654",
-      "street": {
-        "id": 1772234,
-        "name": "On or near Bendibus Hill"
-      },
-      "longitude": "-4.284949"
-    },
-    "operation": false,
-    "officer_defined_ethnicity": null,
-    "type": "Vehicle search",
-    "operation_name": null,
-    "object_of_search": "Offensive weapons"
-  },
-  {
     "age_range": "over 34",
     "outcome": "A no further action disposal",
     "involved_person": true,
@@ -11567,7 +11567,7 @@
     "age_range": "over 34",
     "outcome": "Arrest",
     "involved_person": true,
-    "self_defined_ethnicity": "Black/African/Caribbean/Black British - Caribbean",
+    "self_defined_ethnicity": "White - English/Welsh/Scottish/Northern Irish/British",
     "gender": "Male",
     "legislation": "Police and Criminal Evidence Act 1984 (section 1)",
     "outcome_linked_to_object_of_search": true,
@@ -12127,7 +12127,7 @@
     "age_range": "10-17",
     "outcome": "A no further action disposal",
     "involved_person": true,
-    "self_defined_ethnicity": "White - Any other White background",
+    "self_defined_ethnicity": "White - English/Welsh/Scottish/Northern Irish/British",
     "gender": "Male",
     "legislation": "Police and Criminal Evidence Act 1984 (section 1)",
     "outcome_linked_to_object_of_search": true,
