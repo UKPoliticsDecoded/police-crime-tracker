@@ -1,0 +1,941 @@
+[
+  {
+    "category": "drugs",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.490837",
+      "street": {
+        "id": 1863831,
+        "name": "On or near Thistle Way"
+      },
+      "longitude": "-3.221095"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Awaiting court outcome",
+      "date": "2026-10"
+    },
+    "persistent_id": "f2608a8dde81a977664f18d3b8fddfc61cf98de25d9ac9367e26cdeedfc72b63",
+    "id": 138113065,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "public-order",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.534491",
+      "street": {
+        "id": 1867040,
+        "name": "On or near Cypress Crescent"
+      },
+      "longitude": "-3.093701"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "f19628674b8965a8be4961ad8187d3a68e55fffbfd263dbd499a556dae4ae921",
+    "id": 138013608,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "public-order",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.534491",
+      "street": {
+        "id": 1867040,
+        "name": "On or near Cypress Crescent"
+      },
+      "longitude": "-3.093701"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "3c9c757625089296c4a10f77d52da30c6fdb31171a0ecb5edc0927a6283d7dad",
+    "id": 138016670,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "public-order",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.525929",
+      "street": {
+        "id": 1867122,
+        "name": "On or near Maes-y-crochan"
+      },
+      "longitude": "-3.088148"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Investigation complete; no suspect identified",
+      "date": "2026-10"
+    },
+    "persistent_id": "e5fd272c812cceac35e52451c2dbb5c9c9cf83ed666c02d285cbc1f75bd095f5",
+    "id": 138014298,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.494949",
+      "street": {
+        "id": 1862696,
+        "name": "On or near Pentrebane Drive"
+      },
+      "longitude": "-3.261612"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "e2c3b1187a5947efced7521ae9a87a411ca09e84688e9f5f3b5e5fcf73f7c8f3",
+    "id": 138081824,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.461611",
+      "street": {
+        "id": 1865151,
+        "name": "On or near York Place"
+      },
+      "longitude": "-3.186300"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "bc3245bf8d4f5220513b52aaae474971689e54ea57faaf2df2fcf856b080745b",
+    "id": 137979479,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.530849",
+      "street": {
+        "id": 1866979,
+        "name": "On or near Old Newport Road"
+      },
+      "longitude": "-3.101427"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "924c518856b9ce0abe623724016e91a714e1916f9c3dc3cdcf3f12bbefc5c2e6",
+    "id": 138016208,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.504455",
+      "street": {
+        "id": 1863778,
+        "name": "On or near Durlston Close"
+      },
+      "longitude": "-3.226776"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "38bea621e084968176ccb0ef138ddc56a003f035388079c438454b34c076c375",
+    "id": 138077912,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.480251",
+      "street": {
+        "id": 1865720,
+        "name": "On or near Charles Street"
+      },
+      "longitude": "-3.172945"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "09b3ed7cb38fe12a6682e129c244c0174b68fe1cc856156692eb6a86933011c5",
+    "id": 137976829,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.520893",
+      "street": {
+        "id": 1865732,
+        "name": "On or near Pendraw Place"
+      },
+      "longitude": "-3.172158"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "6360342f8181ed3de3e3e28541b00cba5bc5198d60829b71ac76a8dd6395daf6",
+    "id": 137976665,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.505654",
+      "street": {
+        "id": 1856106,
+        "name": "On or near Oaklands Close"
+      },
+      "longitude": "-3.592925"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "49feecb1c10e3517535a34418fdd556159e8bd87a5ef0ab07e0ae757ffe9a31b",
+    "id": 137977125,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.405359",
+      "street": {
+        "id": 1862166,
+        "name": "On or near Pontypridd Road"
+      },
+      "longitude": "-3.293161"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "dc566d490f9a06675ea21b78213f1731c3e21d7326674c0c3952816d4e0ced63",
+    "id": 138119099,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.530945",
+      "street": {
+        "id": 1856729,
+        "name": "On or near Prison"
+      },
+      "longitude": "-3.563139"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "a7ecaab41bf649599501593a70e4b9e1256050201372ed74d54a66ba0b344ffe",
+    "id": 138112238,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "anti-social-behaviour",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.774215",
+      "street": {
+        "id": 1524012,
+        "name": "On or near Bethel Road"
+      },
+      "longitude": "-3.782333"
+    },
+    "context": "",
+    "outcome_status": null,
+    "persistent_id": "",
+    "id": 137976905,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "criminal-damage-arson",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.776551",
+      "street": {
+        "id": 1524006,
+        "name": "On or near Bridge Street"
+      },
+      "longitude": "-3.787817"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "c5951460acd3baf0a27c0b8b2f645dcc06e02827fff04e0563052a5cf2b847c0",
+    "id": 137976635,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "criminal-damage-arson",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.678635",
+      "street": {
+        "id": 1850965,
+        "name": "On or near Swansea West Service Area"
+      },
+      "longitude": "-3.994938"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "8235b78650ef6a302c7908bfd91d5e451a1f17815ff77c3178651e5b30a7cb23",
+    "id": 137977613,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "drugs",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.752997",
+      "street": {
+        "id": 1853970,
+        "name": "On or near Owen's Lane"
+      },
+      "longitude": "-3.799231"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Local resolution",
+      "date": "2026-10"
+    },
+    "persistent_id": "99bf174ce620b2ae54ee085bacc8f8d79e613667a5da48d3dfcfdb7e8215c1f1",
+    "id": 137978293,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "shoplifting",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.670806",
+      "street": {
+        "id": 1850206,
+        "name": "On or near Cecil Road"
+      },
+      "longitude": "-4.037662"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "93d663765c0c9b582ce727edb4d22a510f4f3bc7b0ba6bc21f304a7e1545d27b",
+    "id": 137978213,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.670740",
+      "street": {
+        "id": 1853487,
+        "name": "On or near Waun Las"
+      },
+      "longitude": "-3.818283"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "f5c8e793abdda70476c68ff8963cd24e62de98ed577846fa2b60f586bf085521",
+    "id": 137977431,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.669828",
+      "street": {
+        "id": 1849888,
+        "name": "On or near Bryncelyn Road"
+      },
+      "longitude": "-4.053035"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "411119239de23c9124c38cfd780ac899ba9cf917aef80f8bb91aed236e7ec876",
+    "id": 137977150,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.668222",
+      "street": {
+        "id": 1850011,
+        "name": "On or near Park Close"
+      },
+      "longitude": "-4.045630"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "64e93a98d11fad905668f38050dea1c408e8c8d16c068150e41bec532d270b57",
+    "id": 137977062,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.641428",
+      "street": {
+        "id": 1852025,
+        "name": "On or near Tabernacle Street"
+      },
+      "longitude": "-3.938339"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "e0cbad2135306a4b546cecc5eacf51f5b5abdeb0aa0060adeab50c3ffe3486e5",
+    "id": 137979825,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.712538",
+      "street": {
+        "id": 1850074,
+        "name": "On or near Llys Morfa"
+      },
+      "longitude": "-4.041449"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "41b3c7748e664597b30a79f312ccf4bde6cca4832a2156a4d11a5bf8af271465",
+    "id": 137978978,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.624596",
+      "street": {
+        "id": 1851423,
+        "name": "On or near Dyfed Close"
+      },
+      "longitude": "-3.966372"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "8d1668513acff7b28ebd1ca4f20d1d1640525510c57500d5ac4b25f6f4734eb8",
+    "id": 137978228,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.618556",
+      "street": {
+        "id": 1852048,
+        "name": "On or near Nightclub"
+      },
+      "longitude": "-3.938607"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "18b1634d0d043f50a81f0fe29526ed13a33e966b90b7efeb976f54d1def39be0",
+    "id": 137978413,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.793904",
+      "street": {
+        "id": 1523936,
+        "name": "On or near New Road"
+      },
+      "longitude": "-3.810227"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "9240f32d5f40bf5fef6aec2e4c344b72651972738e778c0e5fbb817f0ee448e4",
+    "id": 137978769,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.621067",
+      "street": {
+        "id": 1854597,
+        "name": "On or near Heol Taliesin"
+      },
+      "longitude": "-3.751419"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "9607f0ee917e4ae65a979a269df49dfac7f2a85f1285c8a5d70a442051670e8b",
+    "id": 137977659,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.618010",
+      "street": {
+        "id": 1851705,
+        "name": "On or near Little Gam Street"
+      },
+      "longitude": "-3.950429"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "7d8447798379b9b368571628e2b3338de3efebf104c9a2ded917cb2551d8b6fa",
+    "id": 137979529,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.794114",
+      "street": {
+        "id": 1852957,
+        "name": "On or near St Davids Road"
+      },
+      "longitude": "-3.859584"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "ff9c59f832272e74c05d608c7feb9793672489d29c4e8f1e66cb8a9d19d3ed77",
+    "id": 137979920,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.669574",
+      "street": {
+        "id": 1850065,
+        "name": "On or near Supermarket"
+      },
+      "longitude": "-4.042857"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "bcb433bf1fa56a2271e2e234058a00b0ecccd0486349a96558c5c50bb00a4d1b",
+    "id": 137977936,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.645277",
+      "street": {
+        "id": 1853500,
+        "name": "On or near Llys-y-nant"
+      },
+      "longitude": "-3.818637"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Investigation complete; no suspect identified",
+      "date": "2026-10"
+    },
+    "persistent_id": "836ee483a1302baa919611eb8c2b8e41268cf8c3b983b8a4a40721699d3724a2",
+    "id": 137978173,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.683746",
+      "street": {
+        "id": 1852284,
+        "name": "On or near Rhodfa'r Eos"
+      },
+      "longitude": "-3.925247"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "da5a96cb01b2d3f4f5960ec586baec41915eceb9bbe809072129804053cab6b5",
+    "id": 137976949,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.621848",
+      "street": {
+        "id": 1852084,
+        "name": "On or near Parking Area"
+      },
+      "longitude": "-3.936927"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "44e4a8a4ad3839e882bf3fc636bcbb79702f92bd492da0c0d8a67879200778d6",
+    "id": 137977294,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "other-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.646952",
+      "street": {
+        "id": 1851771,
+        "name": "On or near Villa Terrace"
+      },
+      "longitude": "-3.947985"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "d2c6911cb371311b4de1b773d770a04701f57257ebb5c970e97782b93b201a47",
+    "id": 137977949,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "other-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.621067",
+      "street": {
+        "id": 1854597,
+        "name": "On or near Heol Taliesin"
+      },
+      "longitude": "-3.751419"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Awaiting court outcome",
+      "date": "2026-10"
+    },
+    "persistent_id": "cd25b393cd56f9ce9463162b0bc7130bae479a8c4e253b9c0ef1fb314656f3bc",
+    "id": 137977961,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "anti-social-behaviour",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.657484",
+      "street": {
+        "id": 1861262,
+        "name": "On or near Caemaen Street"
+      },
+      "longitude": "-3.340445"
+    },
+    "context": "",
+    "outcome_status": null,
+    "persistent_id": "",
+    "id": 138017343,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "vehicle-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.700632",
+      "street": {
+        "id": 1859460,
+        "name": "On or near Canal Road"
+      },
+      "longitude": "-3.412120"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "77ca233ffdfb064b07f97daf0e1d11f39d8611cecbe9e58f0899796be0b78520",
+    "id": 138012373,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.751310",
+      "street": {
+        "id": 1860031,
+        "name": "On or near Cromwell Street"
+      },
+      "longitude": "-3.381843"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Awaiting court outcome",
+      "date": "2026-10"
+    },
+    "persistent_id": "37cdc9a28bdcf3e649397f4787dcc6c70f84b858520c4fa33151873e3c29370b",
+    "id": 138012838,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.761816",
+      "street": {
+        "id": 1859875,
+        "name": "On or near Bramble Close"
+      },
+      "longitude": "-3.389931"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "3a9bafdd07065a887d40b09d7a2b6c44e642bef565083ff4a8b56e59277497a9",
+    "id": 138013953,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.746665",
+      "street": {
+        "id": 1860147,
+        "name": "On or near Glebeland Street"
+      },
+      "longitude": "-3.379239"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "4f8a7a314325d74b14fa266ae644b5b0f928d14418fee1fe10c0cb27fadb1b77",
+    "id": 137979522,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.615390",
+      "street": {
+        "id": 1858556,
+        "name": "On or near Station Street"
+      },
+      "longitude": "-3.449669"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "5875f8051dc3ce5ed0aae313a91f71250f74d4fd7e1910871c4546de8bd7448b",
+    "id": 137979028,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.626574",
+      "street": {
+        "id": 1857798,
+        "name": "On or near Marian Street"
+      },
+      "longitude": "-3.482922"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "35f7061798856a439ceb4cafefaf033c3f2bd30f702ee5b4f8842c87b0f93f18",
+    "id": 138211657,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.749802",
+      "street": {
+        "id": 1859408,
+        "name": "On or near Winch Fawr Road"
+      },
+      "longitude": "-3.416362"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "3401a3cc85c49391b9eb8241d57a9c3d5b198c3d10a6b88de0944bbf287ee661",
+    "id": 138013669,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.767650",
+      "street": {
+        "id": 1859995,
+        "name": "On or near Wellingtonia Close"
+      },
+      "longitude": "-3.383154"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "20810fce59e2bd8829e153601b36680e4a92d110cce235b8404062fef5d26029",
+    "id": 137978240,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "51.777389",
+      "street": {
+        "id": 1855300,
+        "name": "On or near Moorlands"
+      },
+      "longitude": "-3.661490"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Action to be taken by another organisation",
+      "date": "2026-10"
+    },
+    "persistent_id": "d22cc4efc69562990e43a4d3895fb4683cc7e178313d9989e61b036aa629580d",
+    "id": 137978353,
+    "location_subtype": "",
+    "month": "2026-10"
+  }
+]

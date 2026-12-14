@@ -36,7 +36,8 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
   ],
   "series": [
     {
@@ -9398,6 +9399,259 @@
         }
       },
       "rolling_12mo_crime_count": 5672066,
+      "rolling_window_months": 12
+    },
+    {
+      "month": "2026-10",
+      "national_crime_count": 467814,
+      "national_crime_categories": {
+        "anti-social-behaviour": 75522,
+        "bicycle-theft": 4530,
+        "burglary": 17778,
+        "criminal-damage-arson": 29820,
+        "drugs": 15925,
+        "other-theft": 32080,
+        "possession-of-weapons": 4671,
+        "public-order": 30308,
+        "robbery": 6322,
+        "shoplifting": 47743,
+        "theft-from-the-person": 7475,
+        "vehicle-crime": 25585,
+        "violent-crime": 160136,
+        "other-crime": 9919
+      },
+      "national_stop_and_search_count": 20969,
+      "national_crime_rate_per_1000": 7.322,
+      "methodology": "full-force-boundary",
+      "coverage_mix": {
+        "full-force-boundary": 44
+      },
+      "forces_total": 44,
+      "forces_succeeded": 44,
+      "forces_failed": 0,
+      "per_force": {
+        "avon-and-somerset": {
+          "crime_count": 14619,
+          "stop_and_search_count": 425,
+          "crime_rate_per_1000": 8.019
+        },
+        "bedfordshire": {
+          "crime_count": 5581,
+          "stop_and_search_count": 11,
+          "crime_rate_per_1000": 7.398
+        },
+        "cambridgeshire": {
+          "crime_count": 7194,
+          "stop_and_search_count": 288,
+          "crime_rate_per_1000": 7.639
+        },
+        "cheshire": {
+          "crime_count": 6908,
+          "stop_and_search_count": 1104,
+          "crime_rate_per_1000": 6.024
+        },
+        "city-of-london": {
+          "crime_count": 775,
+          "stop_and_search_count": 127,
+          "crime_rate_per_1000": null
+        },
+        "cleveland": {
+          "crime_count": 8115,
+          "stop_and_search_count": 1,
+          "crime_rate_per_1000": 13.544
+        },
+        "cumbria": {
+          "crime_count": 3323,
+          "stop_and_search_count": 757,
+          "crime_rate_per_1000": 6.469
+        },
+        "derbyshire": {
+          "crime_count": 8480,
+          "stop_and_search_count": 454,
+          "crime_rate_per_1000": 7.691
+        },
+        "devon-and-cornwall": {
+          "crime_count": 11812,
+          "stop_and_search_count": 460,
+          "crime_rate_per_1000": 6.407
+        },
+        "dorset": {
+          "crime_count": 5079,
+          "stop_and_search_count": 203,
+          "crime_rate_per_1000": 6.374
+        },
+        "durham": {
+          "crime_count": 7208,
+          "stop_and_search_count": 214,
+          "crime_rate_per_1000": 11.046
+        },
+        "essex": {
+          "crime_count": 14574,
+          "stop_and_search_count": 1150,
+          "crime_rate_per_1000": 7.501
+        },
+        "gloucestershire": {
+          "crime_count": 3669,
+          "stop_and_search_count": 131,
+          "crime_rate_per_1000": 5.461
+        },
+        "greater-manchester": {
+          "crime_count": 40,
+          "stop_and_search_count": 42,
+          "crime_rate_per_1000": 0.013
+        },
+        "gwent": {
+          "crime_count": 6064,
+          "stop_and_search_count": 0,
+          "crime_rate_per_1000": 10.081
+        },
+        "hampshire": {
+          "crime_count": 14490,
+          "stop_and_search_count": 12,
+          "crime_rate_per_1000": 7.023
+        },
+        "dyfed-powys": {
+          "crime_count": 3560,
+          "stop_and_search_count": 3,
+          "crime_rate_per_1000": 6.801
+        },
+        "hertfordshire": {
+          "crime_count": 9402,
+          "stop_and_search_count": 572,
+          "crime_rate_per_1000": 7.586
+        },
+        "humberside": {
+          "crime_count": 8313,
+          "stop_and_search_count": 275,
+          "crime_rate_per_1000": 8.613
+        },
+        "kent": {
+          "crime_count": 15323,
+          "stop_and_search_count": 1707,
+          "crime_rate_per_1000": 7.876
+        },
+        "lancashire": {
+          "crime_count": 12939,
+          "stop_and_search_count": 1828,
+          "crime_rate_per_1000": 8.008
+        },
+        "leicestershire": {
+          "crime_count": 8680,
+          "stop_and_search_count": 380,
+          "crime_rate_per_1000": 7.373
+        },
+        "lincolnshire": {
+          "crime_count": 6288,
+          "stop_and_search_count": 2,
+          "crime_rate_per_1000": 7.919
+        },
+        "merseyside": {
+          "crime_count": 13169,
+          "stop_and_search_count": 4210,
+          "crime_rate_per_1000": 8.904
+        },
+        "metropolitan": {
+          "crime_count": 89813,
+          "stop_and_search_count": 823,
+          "crime_rate_per_1000": 9.862
+        },
+        "norfolk": {
+          "crime_count": 5653,
+          "stop_and_search_count": 21,
+          "crime_rate_per_1000": 5.979
+        },
+        "north-wales": {
+          "crime_count": 5606,
+          "stop_and_search_count": 324,
+          "crime_rate_per_1000": 8.06
+        },
+        "north-yorkshire": {
+          "crime_count": 5310,
+          "stop_and_search_count": 5,
+          "crime_rate_per_1000": 6.26
+        },
+        "northamptonshire": {
+          "crime_count": 5834,
+          "stop_and_search_count": 261,
+          "crime_rate_per_1000": 7.082
+        },
+        "northumbria": {
+          "crime_count": 13928,
+          "stop_and_search_count": 350,
+          "crime_rate_per_1000": 9.217
+        },
+        "nottinghamshire": {
+          "crime_count": 64,
+          "stop_and_search_count": 16,
+          "crime_rate_per_1000": 0.054
+        },
+        "northern-ireland": {
+          "crime_count": 12392,
+          "stop_and_search_count": 6,
+          "crime_rate_per_1000": 6.522
+        },
+        "south-wales": {
+          "crime_count": 45,
+          "stop_and_search_count": 8,
+          "crime_rate_per_1000": 0.033
+        },
+        "south-yorkshire": {
+          "crime_count": 14372,
+          "stop_and_search_count": 9,
+          "crime_rate_per_1000": 10.019
+        },
+        "staffordshire": {
+          "crime_count": 9396,
+          "stop_and_search_count": 494,
+          "crime_rate_per_1000": 7.927
+        },
+        "suffolk": {
+          "crime_count": 3829,
+          "stop_and_search_count": 1,
+          "crime_rate_per_1000": 4.848
+        },
+        "surrey": {
+          "crime_count": 7690,
+          "stop_and_search_count": 456,
+          "crime_rate_per_1000": 6.126
+        },
+        "sussex": {
+          "crime_count": 13802,
+          "stop_and_search_count": 22,
+          "crime_rate_per_1000": 7.81
+        },
+        "thames-valley": {
+          "crime_count": 16248,
+          "stop_and_search_count": 1469,
+          "crime_rate_per_1000": 6.107
+        },
+        "warwickshire": {
+          "crime_count": 4277,
+          "stop_and_search_count": 3,
+          "crime_rate_per_1000": 6.641
+        },
+        "west-mercia": {
+          "crime_count": 8531,
+          "stop_and_search_count": 312,
+          "crime_rate_per_1000": 6.323
+        },
+        "west-midlands": {
+          "crime_count": 28286,
+          "stop_and_search_count": 69,
+          "crime_rate_per_1000": 9.344
+        },
+        "west-yorkshire": {
+          "crime_count": 23896,
+          "stop_and_search_count": 1775,
+          "crime_rate_per_1000": 9.857
+        },
+        "wiltshire": {
+          "crime_count": 4165,
+          "stop_and_search_count": 189,
+          "crime_rate_per_1000": 5.397
+        }
+      },
+      "rolling_12mo_crime_count": 5666052,
       "rolling_window_months": 12
     }
   ],

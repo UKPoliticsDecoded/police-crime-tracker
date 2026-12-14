@@ -1,0 +1,836 @@
+[
+  {
+    "category": "anti-social-behaviour",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.616526",
+      "street": {
+        "id": 1926483,
+        "name": "On or near Park/open Space"
+      },
+      "longitude": "-2.044284"
+    },
+    "context": "",
+    "outcome_status": null,
+    "persistent_id": "",
+    "id": 138074239,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "anti-social-behaviour",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.641905",
+      "street": {
+        "id": 1816797,
+        "name": "On or near Station Road"
+      },
+      "longitude": "-2.180911"
+    },
+    "context": "",
+    "outcome_status": null,
+    "persistent_id": "",
+    "id": 138062533,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "burglary",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.590943",
+      "street": {
+        "id": 1887367,
+        "name": "On or near Hesketh Drive"
+      },
+      "longitude": "-2.692629"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Investigation complete; no suspect identified",
+      "date": "2026-10"
+    },
+    "persistent_id": "896a32ad9ca141e245de6698b074313116eb171f8ac16770de9e8e04ce2879c1",
+    "id": 138041324,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "criminal-damage-arson",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.530758",
+      "street": {
+        "id": 1890879,
+        "name": "On or near Wellfield Road"
+      },
+      "longitude": "-2.558102"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Investigation complete; no suspect identified",
+      "date": "2026-10"
+    },
+    "persistent_id": "cd023ad3f4d1da03b720b24741578b95443d184aa4be5c13aa57e8ca3e37e6e5",
+    "id": 137976295,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "drugs",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.509266",
+      "street": {
+        "id": 1891263,
+        "name": "On or near Hill Crest Avenue"
+      },
+      "longitude": "-2.540781"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "6315ff0a2d6c5560f88fb441fe28fde2c40a4da11a46231c04f1e9cf814f0977",
+    "id": 138037944,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "drugs",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.590943",
+      "street": {
+        "id": 1887367,
+        "name": "On or near Hesketh Drive"
+      },
+      "longitude": "-2.692629"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "a647525915a61e72d69cde9f211f6129abee0ca0aefe1f24823ee13dfefb7aff",
+    "id": 138051448,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "drugs",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.555560",
+      "street": {
+        "id": 1892341,
+        "name": "On or near Snydale Close"
+      },
+      "longitude": "-2.507106"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "9cc7273357055248ad2ad547f252db9106198132a7867b19bd8509600a12e81f",
+    "id": 138058287,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "other-theft",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.590943",
+      "street": {
+        "id": 1887367,
+        "name": "On or near Hesketh Drive"
+      },
+      "longitude": "-2.692629"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Investigation complete; no suspect identified",
+      "date": "2026-10"
+    },
+    "persistent_id": "1f79d94199498bacb32a13661836a1d65bdc6adf8f08f53ae9b7ff12e1a014fb",
+    "id": 138055781,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "other-theft",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.524307",
+      "street": {
+        "id": 1906715,
+        "name": "On or near Bury New Road"
+      },
+      "longitude": "-2.277005"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "ea70aca8465a7df4f8ff102cfd91e2f1154238f310d048b6e3dc0cc6bfcca4e3",
+    "id": 138125502,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "possession-of-weapons",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.590943",
+      "street": {
+        "id": 1887367,
+        "name": "On or near Hesketh Drive"
+      },
+      "longitude": "-2.692629"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "a67f16c2b0b585c5cfb47d9707844681dd55810fa0aaeb5cd12d9f1f1bfcad6a",
+    "id": 138053471,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "public-order",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.594535",
+      "street": {
+        "id": 1894625,
+        "name": "On or near Peak Street"
+      },
+      "longitude": "-2.443556"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "31dbef629e5a15b261cc1ec77630d90faecbaac96f960045de7ff0615f01ce11",
+    "id": 138093459,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "vehicle-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.435581",
+      "street": {
+        "id": 1915256,
+        "name": "On or near Wellington Road North"
+      },
+      "longitude": "-2.184352"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Investigation complete; no suspect identified",
+      "date": "2026-10"
+    },
+    "persistent_id": "6f6a0ba8323ed4fbb18ae78145d2140d61153310d375b85958780ff50b03de50",
+    "id": 138170036,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.360942",
+      "street": {
+        "id": 1911659,
+        "name": "On or near Greenhythe Road"
+      },
+      "longitude": "-2.220137"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-11"
+    },
+    "persistent_id": "3667b8ac612d0051c4b9466ad82967ae34555c62178d920c2ffd157613ad8a5b",
+    "id": 138106872,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.383887",
+      "street": {
+        "id": 1921176,
+        "name": "On or near Parking Area"
+      },
+      "longitude": "-2.130472"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "3a3a503e31a56eb5d52366c0394536d4de087ae35836e3c3cf4b9655ca0a3b14",
+    "id": 138174554,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.632434",
+      "street": {
+        "id": 1915212,
+        "name": "On or near Mountain Ash"
+      },
+      "longitude": "-2.185694"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "cb07cfd0487c27682af9ea9829611c4c9a6cb2f259cefc312236be2ae672be41",
+    "id": 138176476,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.499458",
+      "street": {
+        "id": 1922254,
+        "name": "On or near Howbro Drive"
+      },
+      "longitude": "-2.116973"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "edb9edfebb242f7fae42abf2df7b43dcd012c1acdc09405b62cf58f5b914e242",
+    "id": 138138786,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.362049",
+      "street": {
+        "id": 1907487,
+        "name": "On or near Parking Area"
+      },
+      "longitude": "-2.267957"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "0222c051f80bab8c3ba133984344a81b2e857a35810895c7ae369136da86d6b9",
+    "id": 138052007,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.395606",
+      "street": {
+        "id": 1916382,
+        "name": "On or near Panama Close"
+      },
+      "longitude": "-2.174434"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "95df03bb33e233570a8e8e12057df1f8701d6134519ffefe43363359620a9006",
+    "id": 138073412,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.477547",
+      "street": {
+        "id": 1909057,
+        "name": "On or near Shopping Area"
+      },
+      "longitude": "-2.249745"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "048f9a25f92e80edd6f9cef96e4c3b58d50d178e88d5ffd6c17dd2c6950667bb",
+    "id": 138059650,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.525908",
+      "street": {
+        "id": 1892717,
+        "name": "On or near Yarnside Close"
+      },
+      "longitude": "-2.494020"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "440486346a2a23f1bf59f8b55dbba45ffab09e63ec0fc401b2b607f8f8125724",
+    "id": 138054364,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.471570",
+      "street": {
+        "id": 1908615,
+        "name": "On or near Melbourne Street"
+      },
+      "longitude": "-2.253627"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "0c534aea5fe2eeb2f3912aee9dd72c2389aab9b05273c046d7e4db7a1f4094e2",
+    "id": 138237307,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.419524",
+      "street": {
+        "id": 1911907,
+        "name": "On or near Scarisbrick Avenue"
+      },
+      "longitude": "-2.218514"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "91a1a58114db2be1f08d1fc221f3286997033d1cad1389baaefb7797a51affa2",
+    "id": 138249352,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.616342",
+      "street": {
+        "id": 1916924,
+        "name": "On or near Holmes Road"
+      },
+      "longitude": "-2.169252"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "3e7aba6c5041571677e218fbee43a5b26b0b4f1938c645cf6e5bb8b0c997bb1c",
+    "id": 138050852,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.593971",
+      "street": {
+        "id": 1891129,
+        "name": "On or near Watts Street"
+      },
+      "longitude": "-2.545111"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "78ff6ee719cd589cd848405b20bcaeda253db181ee921ebb333fe28644c4e189",
+    "id": 138055420,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.473877",
+      "street": {
+        "id": 1908470,
+        "name": "On or near Parking Area"
+      },
+      "longitude": "-2.255177"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "e80995ae7328c2cff183a54dff071eb92c629ed12c6aeb09314e629c89c38a3c",
+    "id": 138057337,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.516316",
+      "street": {
+        "id": 1889752,
+        "name": "On or near Dunster Close"
+      },
+      "longitude": "-2.602206"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "d281786299c985b920c59be9efefe424e6171d26114129819ba7c81783c3c78a",
+    "id": 138058243,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.514995",
+      "street": {
+        "id": 1887811,
+        "name": "On or near Castlemere Close"
+      },
+      "longitude": "-2.669658"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "6d93fea85da6e01909cb93bac69e20a5f05c79cc27ae3d580ef03189780bb15b",
+    "id": 138058539,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.514995",
+      "street": {
+        "id": 1887811,
+        "name": "On or near Castlemere Close"
+      },
+      "longitude": "-2.669658"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "4744123d673043520c02eef624c48eb1d5eeed93bd52261ff44da55fdaa9b9c0",
+    "id": 138058568,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.599211",
+      "street": {
+        "id": 1891335,
+        "name": "On or near Cooke Street"
+      },
+      "longitude": "-2.537230"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "1c14383ddeb0090cc4a32294230634f657fc588090d033c8ad91eee15e7686a1",
+    "id": 138059123,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.509133",
+      "street": {
+        "id": 1925704,
+        "name": "On or near Westminster Avenue"
+      },
+      "longitude": "-2.079832"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "9708a02053b41805d654999bed21c54e7a6ff407786cce08936c4b13164ce698",
+    "id": 138041399,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.541629",
+      "street": {
+        "id": 1890490,
+        "name": "On or near Hoade Street"
+      },
+      "longitude": "-2.574497"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "a3550bb92077727f45a2516400ccab20a1a40ac4db646f46d7ce54f899e88034",
+    "id": 138170745,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.438257",
+      "street": {
+        "id": 1926590,
+        "name": "On or near Nether Street"
+      },
+      "longitude": "-2.067701"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Unable to prosecute suspect",
+      "date": "2026-10"
+    },
+    "persistent_id": "a9cb6613d581f6fbf2495856ba47ee2c973ca3ea6fbdf1b84816df6ee84ac697",
+    "id": 138173120,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.477047",
+      "street": {
+        "id": 1910716,
+        "name": "On or near Shopping Area"
+      },
+      "longitude": "-2.229974"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "1847a7535fc14eada212f5125667ee3bb843c2623bc38e24bb45cb46dde6bd3c",
+    "id": 138090435,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.515630",
+      "street": {
+        "id": 1905832,
+        "name": "On or near Chapel Road"
+      },
+      "longitude": "-2.286268"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "e48d90910117db7cfaf884b15d3a5aec86c7a759517e0611975c7fce8f6769c9",
+    "id": 137998007,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.447041",
+      "street": {
+        "id": 1910650,
+        "name": "On or near Compstall Avenue"
+      },
+      "longitude": "-2.231287"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "2592a3468759d857a6d6a07d4d53f309edd1f28ec7c291c0c7deca1449b1484b",
+    "id": 138051311,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.594535",
+      "street": {
+        "id": 1894625,
+        "name": "On or near Peak Street"
+      },
+      "longitude": "-2.443556"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "61c0efe69538629c1003c03c9f84e18a3b66c14db3d5a1d84cc5422518a6ce18",
+    "id": 138095108,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "violent-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.393568",
+      "street": {
+        "id": 1906959,
+        "name": "On or near Blackcarr Road"
+      },
+      "longitude": "-2.273914"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "471289985d836f323220899d8eb8ca21ca4d8b4b326310c0124d4aa08b87d36b",
+    "id": 138099006,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "other-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.535600",
+      "street": {
+        "id": 1891397,
+        "name": "On or near Pinfold Close"
+      },
+      "longitude": "-2.535262"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "bbedbe7f9edf4b4cd489d8b6c67dfe86a42d5ee80875f9c55cad6b905d58cb46",
+    "id": 138125483,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "other-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.471570",
+      "street": {
+        "id": 1908615,
+        "name": "On or near Melbourne Street"
+      },
+      "longitude": "-2.253627"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "7c6e55ecf267ce19ef9dcd0d4d771f66ece87f8e49bdd7bde1d06e4e1dc07af9",
+    "id": 138237306,
+    "location_subtype": "",
+    "month": "2026-10"
+  },
+  {
+    "category": "other-crime",
+    "location_type": "Force",
+    "location": {
+      "latitude": "53.503711",
+      "street": {
+        "id": 1916414,
+        "name": "On or near Brook Street"
+      },
+      "longitude": "-2.174607"
+    },
+    "context": "",
+    "outcome_status": {
+      "category": "Under investigation",
+      "date": "2026-10"
+    },
+    "persistent_id": "8c48a39b6484fc719a928a5d3c8d960643d4de6897cec6dd88d92b105ac38b24",
+    "id": 138123841,
+    "location_subtype": "",
+    "month": "2026-10"
+  }
+]
