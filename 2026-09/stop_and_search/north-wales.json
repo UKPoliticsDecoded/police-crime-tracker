@@ -8764,6 +8764,34 @@
     "object_of_search": "Controlled drugs"
   },
   {
+    "age_range": "25-34",
+    "outcome": "Community resolution",
+    "involved_person": true,
+    "self_defined_ethnicity": "Black/African/Caribbean/Black British - Caribbean",
+    "gender": "Male",
+    "legislation": "Misuse of Drugs Act 1971 (section 23)",
+    "outcome_linked_to_object_of_search": true,
+    "datetime": "2026-09-27T00:17:00+00:00",
+    "removal_of_more_than_outer_clothing": false,
+    "outcome_object": {
+      "id": "bu-community-resolution",
+      "name": "Community resolution"
+    },
+    "location": {
+      "latitude": "53.169239",
+      "street": {
+        "id": 1513272,
+        "name": "On or near Sports/Recreation Area"
+      },
+      "longitude": "-3.133385"
+    },
+    "operation": null,
+    "officer_defined_ethnicity": "Black",
+    "type": "Person search",
+    "operation_name": null,
+    "object_of_search": "Controlled drugs"
+  },
+  {
     "age_range": null,
     "outcome": "A no further action disposal",
     "involved_person": true,
@@ -8792,30 +8820,30 @@
     "object_of_search": "Controlled drugs"
   },
   {
-    "age_range": "25-34",
-    "outcome": "Community resolution",
+    "age_range": null,
+    "outcome": "",
     "involved_person": true,
-    "self_defined_ethnicity": "Black/African/Caribbean/Black British - Caribbean",
-    "gender": "Male",
+    "self_defined_ethnicity": null,
+    "gender": "Female",
     "legislation": "Misuse of Drugs Act 1971 (section 23)",
-    "outcome_linked_to_object_of_search": true,
-    "datetime": "2026-09-27T00:17:00+00:00",
+    "outcome_linked_to_object_of_search": null,
+    "datetime": "2026-09-24T21:20:00+00:00",
     "removal_of_more_than_outer_clothing": false,
     "outcome_object": {
-      "id": "bu-community-resolution",
-      "name": "Community resolution"
+      "id": "",
+      "name": ""
     },
     "location": {
-      "latitude": "53.169239",
+      "latitude": "53.303454",
       "street": {
-        "id": 1513272,
-        "name": "On or near Sports/Recreation Area"
+        "id": 1505003,
+        "name": "On or near Parking Area"
       },
-      "longitude": "-3.133385"
+      "longitude": "-4.686746"
     },
-    "operation": null,
-    "officer_defined_ethnicity": "Black",
-    "type": "Person search",
+    "operation": false,
+    "officer_defined_ethnicity": null,
+    "type": "Person and Vehicle search",
     "operation_name": null,
     "object_of_search": "Controlled drugs"
   }

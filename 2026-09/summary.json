@@ -125,7 +125,7 @@
     "cleveland": {
       "name": "Cleveland Police",
       "coverage": "full-force-boundary",
-      "crime_count": 7740,
+      "crime_count": 7741,
       "crime_categories": {
         "anti-social-behaviour": 1059,
         "bicycle-theft": 32,
@@ -139,25 +139,37 @@
         "shoplifting": 1308,
         "theft-from-the-person": 28,
         "vehicle-crime": 409,
-        "violent-crime": 2367,
+        "violent-crime": 2368,
         "other-crime": 165
       },
       "population": 599150,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 12.918,
+      "crime_rate_per_1000": 12.92,
       "stop_and_search_count": 5
     },
     "cumbria": {
       "name": "Cumbria Constabulary",
       "coverage": "full-force-boundary",
-      "crime_count": 7,
+      "crime_count": 3136,
       "crime_categories": {
-        "other-theft": 1,
-        "violent-crime": 6
+        "anti-social-behaviour": 107,
+        "bicycle-theft": 27,
+        "burglary": 103,
+        "criminal-damage-arson": 254,
+        "drugs": 155,
+        "other-theft": 204,
+        "possession-of-weapons": 32,
+        "public-order": 337,
+        "robbery": 11,
+        "shoplifting": 239,
+        "theft-from-the-person": 12,
+        "vehicle-crime": 87,
+        "violent-crime": 1477,
+        "other-crime": 91
       },
       "population": 513650,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 0.014,
+      "crime_rate_per_1000": 6.105,
       "stop_and_search_count": 592
     },
     "derbyshire": {
@@ -208,7 +220,7 @@
       "population": 1843469,
       "population_source_year": "2025",
       "crime_rate_per_1000": 6.243,
-      "stop_and_search_count": 539
+      "stop_and_search_count": 546
     },
     "dorset": {
       "name": "Dorset Police",
@@ -263,7 +275,7 @@
     "essex": {
       "name": "Essex Police",
       "coverage": "full-force-boundary",
-      "crime_count": 14542,
+      "crime_count": 14543,
       "crime_categories": {
         "anti-social-behaviour": 2041,
         "bicycle-theft": 94,
@@ -277,33 +289,43 @@
         "shoplifting": 1261,
         "theft-from-the-person": 126,
         "vehicle-crime": 854,
-        "violent-crime": 5787,
+        "violent-crime": 5788,
         "other-crime": 304
       },
       "population": 1943003,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 7.484,
+      "crime_rate_per_1000": 7.485,
       "stop_and_search_count": 1151
     },
     "gloucestershire": {
       "name": "Gloucestershire Constabulary",
       "coverage": "full-force-boundary",
-      "crime_count": 12,
+      "crime_count": 3386,
       "crime_categories": {
-        "anti-social-behaviour": 3,
-        "public-order": 1,
-        "violent-crime": 7,
-        "other-crime": 1
+        "anti-social-behaviour": 52,
+        "bicycle-theft": 94,
+        "burglary": 207,
+        "criminal-damage-arson": 223,
+        "drugs": 49,
+        "other-theft": 319,
+        "possession-of-weapons": 21,
+        "public-order": 248,
+        "robbery": 53,
+        "shoplifting": 412,
+        "theft-from-the-person": 17,
+        "vehicle-crime": 207,
+        "violent-crime": 1385,
+        "other-crime": 99
       },
       "population": 671908,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 0.018,
-      "stop_and_search_count": 4
+      "crime_rate_per_1000": 5.039,
+      "stop_and_search_count": 159
     },
     "greater-manchester": {
       "name": "Greater Manchester Police",
       "coverage": "full-force-boundary",
-      "crime_count": 47,
+      "crime_count": 48,
       "crime_categories": {
         "anti-social-behaviour": 1,
         "criminal-damage-arson": 1,
@@ -312,7 +334,7 @@
         "possession-of-weapons": 1,
         "public-order": 3,
         "vehicle-crime": 1,
-        "violent-crime": 31,
+        "violent-crime": 32,
         "other-crime": 1
       },
       "population": 3017590,
@@ -323,13 +345,13 @@
     "gwent": {
       "name": "Gwent Police",
       "coverage": "full-force-boundary",
-      "crime_count": 6023,
+      "crime_count": 6025,
       "crime_categories": {
         "anti-social-behaviour": 1180,
         "bicycle-theft": 14,
         "burglary": 207,
         "criminal-damage-arson": 544,
-        "drugs": 132,
+        "drugs": 133,
         "other-theft": 269,
         "possession-of-weapons": 56,
         "public-order": 660,
@@ -337,12 +359,12 @@
         "shoplifting": 363,
         "theft-from-the-person": 10,
         "vehicle-crime": 268,
-        "violent-crime": 2152,
+        "violent-crime": 2153,
         "other-crime": 130
       },
       "population": 601557,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 10.012,
+      "crime_rate_per_1000": 10.016,
       "stop_and_search_count": 0
     },
     "hampshire": {
@@ -444,7 +466,7 @@
       "population": 965113,
       "population_source_year": "2025",
       "crime_rate_per_1000": 8.129,
-      "stop_and_search_count": 3
+      "stop_and_search_count": 257
     },
     "kent": {
       "name": "Kent Police",
@@ -474,26 +496,26 @@
     "lancashire": {
       "name": "Lancashire Constabulary",
       "coverage": "full-force-boundary",
-      "crime_count": 12566,
+      "crime_count": 12580,
       "crime_categories": {
         "anti-social-behaviour": 2026,
         "bicycle-theft": 86,
-        "burglary": 439,
+        "burglary": 441,
         "criminal-damage-arson": 914,
-        "drugs": 313,
-        "other-theft": 765,
+        "drugs": 314,
+        "other-theft": 766,
         "possession-of-weapons": 134,
-        "public-order": 770,
+        "public-order": 772,
         "robbery": 100,
         "shoplifting": 997,
         "theft-from-the-person": 46,
-        "vehicle-crime": 566,
-        "violent-crime": 5101,
+        "vehicle-crime": 567,
+        "violent-crime": 5108,
         "other-crime": 309
       },
       "population": 1615860,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 7.777,
+      "crime_rate_per_1000": 7.785,
       "stop_and_search_count": 1105
     },
     "leicestershire": {
@@ -549,7 +571,7 @@
     "merseyside": {
       "name": "Merseyside Police",
       "coverage": "full-force-boundary",
-      "crime_count": 12290,
+      "crime_count": 12292,
       "crime_categories": {
         "anti-social-behaviour": 1523,
         "bicycle-theft": 92,
@@ -563,12 +585,12 @@
         "shoplifting": 924,
         "theft-from-the-person": 64,
         "vehicle-crime": 322,
-        "violent-crime": 4882,
+        "violent-crime": 4884,
         "other-crime": 253
       },
       "population": 1479007,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 8.31,
+      "crime_rate_per_1000": 8.311,
       "stop_and_search_count": 3664
     },
     "metropolitan": {
@@ -599,7 +621,7 @@
     "norfolk": {
       "name": "Norfolk Constabulary",
       "coverage": "full-force-boundary",
-      "crime_count": 5728,
+      "crime_count": 5729,
       "crime_categories": {
         "anti-social-behaviour": 803,
         "bicycle-theft": 48,
@@ -608,7 +630,7 @@
         "drugs": 129,
         "other-theft": 370,
         "possession-of-weapons": 74,
-        "public-order": 385,
+        "public-order": 386,
         "robbery": 38,
         "shoplifting": 496,
         "theft-from-the-person": 24,
@@ -618,13 +640,13 @@
       },
       "population": 945427,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 6.059,
+      "crime_rate_per_1000": 6.06,
       "stop_and_search_count": 13
     },
     "north-wales": {
       "name": "North Wales Police",
       "coverage": "full-force-boundary",
-      "crime_count": 5486,
+      "crime_count": 5488,
       "crime_categories": {
         "anti-social-behaviour": 1128,
         "bicycle-theft": 18,
@@ -633,23 +655,23 @@
         "drugs": 157,
         "other-theft": 285,
         "possession-of-weapons": 45,
-        "public-order": 424,
+        "public-order": 425,
         "robbery": 16,
         "shoplifting": 389,
         "theft-from-the-person": 9,
         "vehicle-crime": 95,
-        "violent-crime": 2244,
+        "violent-crime": 2245,
         "other-crime": 121
       },
       "population": 695501,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 7.888,
-      "stop_and_search_count": 315
+      "crime_rate_per_1000": 7.891,
+      "stop_and_search_count": 316
     },
     "north-yorkshire": {
       "name": "North Yorkshire Police",
       "coverage": "full-force-boundary",
-      "crime_count": 5334,
+      "crime_count": 5335,
       "crime_categories": {
         "anti-social-behaviour": 1204,
         "bicycle-theft": 73,
@@ -663,12 +685,12 @@
         "shoplifting": 506,
         "theft-from-the-person": 11,
         "vehicle-crime": 167,
-        "violent-crime": 1829,
+        "violent-crime": 1830,
         "other-crime": 113
       },
       "population": 848251,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 6.288,
+      "crime_rate_per_1000": 6.289,
       "stop_and_search_count": 6
     },
     "northamptonshire": {
@@ -700,26 +722,26 @@
       "name": "Northumbria Police",
       "coverage": "full-force-boundary",
       "coverage_degraded": true,
-      "crime_count": 12836,
+      "crime_count": 12846,
       "crime_categories": {
         "anti-social-behaviour": 2513,
         "burglary": 632,
-        "criminal-damage-arson": 1112,
+        "criminal-damage-arson": 1113,
         "drugs": 183,
-        "other-theft": 635,
+        "other-theft": 636,
         "possession-of-weapons": 88,
         "public-order": 856,
         "robbery": 163,
         "shoplifting": 2181,
-        "vehicle-crime": 625,
-        "violent-crime": 3382,
-        "other-crime": 332,
+        "vehicle-crime": 626,
+        "violent-crime": 3386,
+        "other-crime": 335,
         "bicycle-theft": 66,
         "theft-from-the-person": 68
       },
       "population": 1511048,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 8.495,
+      "crime_rate_per_1000": 8.501,
       "stop_and_search_count": 313
     },
     "nottinghamshire": {
@@ -901,7 +923,7 @@
     "sussex": {
       "name": "Sussex Police",
       "coverage": "full-force-boundary",
-      "crime_count": 14482,
+      "crime_count": 14483,
       "crime_categories": {
         "anti-social-behaviour": 3331,
         "bicycle-theft": 135,
@@ -915,7 +937,7 @@
         "shoplifting": 1627,
         "theft-from-the-person": 73,
         "vehicle-crime": 497,
-        "violent-crime": 4436,
+        "violent-crime": 4437,
         "other-crime": 274
       },
       "population": 1767265,
@@ -926,32 +948,32 @@
     "thames-valley": {
       "name": "Thames Valley Police",
       "coverage": "full-force-boundary",
-      "crime_count": 16432,
+      "crime_count": 16434,
       "crime_categories": {
         "anti-social-behaviour": 1804,
         "bicycle-theft": 251,
         "burglary": 632,
         "criminal-damage-arson": 1157,
         "drugs": 496,
-        "other-theft": 1317,
+        "other-theft": 1318,
         "possession-of-weapons": 109,
         "public-order": 1368,
         "robbery": 204,
         "shoplifting": 1815,
         "theft-from-the-person": 138,
         "vehicle-crime": 890,
-        "violent-crime": 5896,
+        "violent-crime": 5897,
         "other-crime": 355
       },
       "population": 2660673,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 6.176,
+      "crime_rate_per_1000": 6.177,
       "stop_and_search_count": 1290
     },
     "warwickshire": {
       "name": "Warwickshire Police",
       "coverage": "full-force-boundary",
-      "crime_count": 4379,
+      "crime_count": 4380,
       "crime_categories": {
         "anti-social-behaviour": 941,
         "bicycle-theft": 43,
@@ -964,19 +986,19 @@
         "robbery": 37,
         "shoplifting": 348,
         "theft-from-the-person": 11,
-        "vehicle-crime": 270,
+        "vehicle-crime": 271,
         "violent-crime": 1454,
         "other-crime": 97
       },
       "population": 644021,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 6.799,
+      "crime_rate_per_1000": 6.801,
       "stop_and_search_count": 4
     },
     "west-mercia": {
       "name": "West Mercia Police",
       "coverage": "full-force-boundary",
-      "crime_count": 8456,
+      "crime_count": 8459,
       "crime_categories": {
         "anti-social-behaviour": 1389,
         "bicycle-theft": 55,
@@ -989,19 +1011,19 @@
         "robbery": 62,
         "shoplifting": 699,
         "theft-from-the-person": 42,
-        "vehicle-crime": 320,
-        "violent-crime": 3382,
+        "vehicle-crime": 321,
+        "violent-crime": 3384,
         "other-crime": 159
       },
       "population": 1349288,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 6.267,
+      "crime_rate_per_1000": 6.269,
       "stop_and_search_count": 270
     },
     "west-midlands": {
       "name": "West Midlands Police",
       "coverage": "full-force-boundary",
-      "crime_count": 28056,
+      "crime_count": 28060,
       "crime_categories": {
         "anti-social-behaviour": 1030,
         "burglary": 1043,
@@ -1012,7 +1034,7 @@
         "robbery": 597,
         "shoplifting": 3184,
         "vehicle-crime": 2511,
-        "violent-crime": 11431,
+        "violent-crime": 11435,
         "bicycle-theft": 208,
         "drugs": 862,
         "theft-from-the-person": 295,
@@ -1020,13 +1042,13 @@
       },
       "population": 3027190,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 9.268,
+      "crime_rate_per_1000": 9.269,
       "stop_and_search_count": 47
     },
     "west-yorkshire": {
       "name": "West Yorkshire Police",
       "coverage": "full-force-boundary",
-      "crime_count": 23344,
+      "crime_count": 23346,
       "crime_categories": {
         "anti-social-behaviour": 2761,
         "bicycle-theft": 142,
@@ -1040,24 +1062,24 @@
         "shoplifting": 1923,
         "theft-from-the-person": 142,
         "vehicle-crime": 1457,
-        "violent-crime": 8536,
+        "violent-crime": 8538,
         "other-crime": 729
       },
       "population": 2424324,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 9.629,
+      "crime_rate_per_1000": 9.63,
       "stop_and_search_count": 1468
     },
     "wiltshire": {
       "name": "Wiltshire Police",
       "coverage": "full-force-boundary",
-      "crime_count": 4271,
+      "crime_count": 4272,
       "crime_categories": {
         "anti-social-behaviour": 874,
         "bicycle-theft": 40,
         "burglary": 149,
         "criminal-damage-arson": 336,
-        "drugs": 84,
+        "drugs": 85,
         "other-theft": 223,
         "possession-of-weapons": 23,
         "public-order": 308,
@@ -1070,101 +1092,101 @@
       },
       "population": 771678,
       "population_source_year": "2025",
-      "crime_rate_per_1000": 5.535,
+      "crime_rate_per_1000": 5.536,
       "stop_and_search_count": 176
     }
   },
   "national": {
     "forces_included": 44,
-    "crime_count": 479244,
-    "crime_count_raw_sum": 480082,
-    "duplicate_records_removed": 838,
+    "crime_count": 485795,
+    "crime_count_raw_sum": 486634,
+    "duplicate_records_removed": 839,
     "crime_categories": {
-      "anti-social-behaviour": 81162,
-      "bicycle-theft": 4556,
-      "burglary": 17132,
-      "criminal-damage-arson": 29866,
-      "drugs": 15912,
-      "other-theft": 32069,
-      "possession-of-weapons": 4606,
-      "public-order": 32409,
-      "robbery": 6558,
-      "shoplifting": 46873,
-      "vehicle-crime": 25570,
-      "violent-crime": 165508,
-      "other-crime": 9809,
-      "theft-from-the-person": 7214
+      "anti-social-behaviour": 81318,
+      "bicycle-theft": 4677,
+      "burglary": 17444,
+      "criminal-damage-arson": 30344,
+      "drugs": 16119,
+      "other-theft": 32594,
+      "possession-of-weapons": 4659,
+      "public-order": 32997,
+      "robbery": 6622,
+      "shoplifting": 47524,
+      "vehicle-crime": 25868,
+      "violent-crime": 168385,
+      "other-crime": 10001,
+      "theft-from-the-person": 7243
     },
     "crime_category_rates_per_1000": {
-      "anti-social-behaviour": 1.2703,
-      "bicycle-theft": 0.0713,
-      "burglary": 0.2681,
-      "criminal-damage-arson": 0.4674,
-      "drugs": 0.249,
-      "other-theft": 0.5019,
-      "possession-of-weapons": 0.0721,
-      "public-order": 0.5072,
-      "robbery": 0.1026,
-      "shoplifting": 0.7336,
-      "vehicle-crime": 0.4002,
-      "violent-crime": 2.5903,
-      "other-crime": 0.1535,
-      "theft-from-the-person": 0.1129
+      "anti-social-behaviour": 1.2727,
+      "bicycle-theft": 0.0732,
+      "burglary": 0.273,
+      "criminal-damage-arson": 0.4749,
+      "drugs": 0.2523,
+      "other-theft": 0.5101,
+      "possession-of-weapons": 0.0729,
+      "public-order": 0.5164,
+      "robbery": 0.1036,
+      "shoplifting": 0.7438,
+      "vehicle-crime": 0.4049,
+      "violent-crime": 2.6354,
+      "other-crime": 0.1565,
+      "theft-from-the-person": 0.1134
     },
-    "stop_and_search_count": 18703,
+    "stop_and_search_count": 19120,
     "coverage_mix": {
       "full-force-boundary": 44
     },
     "methodology": "full-force-boundary",
     "population_covered": 63894362,
     "population_source_year": "2025",
-    "crime_rate_per_1000": 7.501,
+    "crime_rate_per_1000": 7.603,
     "regions": {
       "england": {
         "forces_included": 39,
-        "crime_count": 442105,
+        "crime_count": 448652,
         "crime_categories": {
-          "anti-social-behaviour": 72947,
-          "bicycle-theft": 4378,
-          "burglary": 16194,
-          "criminal-damage-arson": 26711,
-          "drugs": 14604,
-          "other-theft": 30201,
-          "possession-of-weapons": 4297,
-          "public-order": 29646,
-          "robbery": 6374,
-          "shoplifting": 44279,
-          "vehicle-crime": 24247,
-          "violent-crime": 152169,
-          "other-crime": 8972,
-          "theft-from-the-person": 7086
+          "anti-social-behaviour": 73103,
+          "bicycle-theft": 4499,
+          "burglary": 16506,
+          "criminal-damage-arson": 27189,
+          "drugs": 14810,
+          "other-theft": 30726,
+          "possession-of-weapons": 4350,
+          "public-order": 30233,
+          "robbery": 6438,
+          "shoplifting": 44930,
+          "vehicle-crime": 24545,
+          "violent-crime": 155044,
+          "other-crime": 9164,
+          "theft-from-the-person": 7115
         },
-        "stop_and_search_count": 18343,
+        "stop_and_search_count": 18759,
         "population_covered": 58819181,
-        "crime_rate_per_1000": 7.516
+        "crime_rate_per_1000": 7.628
       },
       "wales": {
         "forces_included": 4,
-        "crime_count": 25780,
+        "crime_count": 25784,
         "crime_categories": {
           "anti-social-behaviour": 4207,
           "bicycle-theft": 146,
           "burglary": 737,
           "criminal-damage-arson": 2052,
-          "drugs": 698,
+          "drugs": 699,
           "other-theft": 1255,
           "possession-of-weapons": 221,
-          "public-order": 2688,
+          "public-order": 2689,
           "robbery": 141,
           "shoplifting": 1979,
           "theft-from-the-person": 108,
           "vehicle-crime": 1143,
-          "violent-crime": 9814,
+          "violent-crime": 9816,
           "other-crime": 591
         },
-        "stop_and_search_count": 352,
+        "stop_and_search_count": 353,
         "population_covered": 3175181,
-        "crime_rate_per_1000": 8.119
+        "crime_rate_per_1000": 8.12
       },
       "northern-ireland": {
         "forces_included": 1,
